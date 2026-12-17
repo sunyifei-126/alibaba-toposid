@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "alibaba-toposid"
+version = "0.1.0"
+description = "TopoSID in PyTorch for graph-aligned semantic IDs and generative recommendation"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = ["torch>=2.4"]
+
+[project.urls]
+Paper = "https://arxiv.org/abs/2612.20909"
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.9", "build>=1.2", "setuptools>=77", "numpy>=1.26"]
+
+[project.scripts]
+toposid = "toposid.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 96
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "B"]

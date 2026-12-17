@@ -1,0 +1,16 @@
+{"id":"tea-bag","vector":[1,0,0,0,0.7,0,0,0,0.3,0,0],"attributes":{"type":"tea","format":"bag","brand":"ridge"}}
+{"id":"tea-tin","vector":[1,0,0,0,0,0.7,0,0,0,0.3,0],"attributes":{"type":"tea","format":"tin","brand":"elm"}}
+{"id":"tea-mug","vector":[1,0,0,0,0,0,0.7,0,0,0,0.3],"attributes":{"type":"tea","format":"mug","brand":"bay"}}
+{"id":"tea-set","vector":[1,0,0,0,0,0,0,0.7,0.3,0,0],"attributes":{"type":"tea","format":"set","brand":"ridge"}}
+{"id":"coffee-bag","vector":[0,1,0,0,0.7,0,0,0,0,0.3,0],"attributes":{"type":"coffee","format":"bag","brand":"elm"}}
+{"id":"coffee-tin","vector":[0,1,0,0,0,0.7,0,0,0,0,0.3],"attributes":{"type":"coffee","format":"tin","brand":"bay"}}
+{"id":"coffee-mug","vector":[0,1,0,0,0,0,0.7,0,0.3,0,0],"attributes":{"type":"coffee","format":"mug","brand":"ridge"}}
+{"id":"coffee-set","vector":[0,1,0,0,0,0,0,0.7,0,0.3,0],"attributes":{"type":"coffee","format":"set","brand":"elm"}}
+{"id":"cocoa-bag","vector":[0,0,1,0,0.7,0,0,0,0,0,0.3],"attributes":{"type":"cocoa","format":"bag","brand":"bay"}}
+{"id":"cocoa-tin","vector":[0,0,1,0,0,0.7,0,0,0.3,0,0],"attributes":{"type":"cocoa","format":"tin","brand":"ridge"}}
+{"id":"cocoa-mug","vector":[0,0,1,0,0,0,0.7,0,0,0.3,0],"attributes":{"type":"cocoa","format":"mug","brand":"elm"}}
+{"id":"cocoa-set","vector":[0,0,1,0,0,0,0,0.7,0,0,0.3],"attributes":{"type":"cocoa","format":"set","brand":"bay"}}
+{"id":"herbs-bag","vector":[0,0,0,1,0.7,0,0,0,0.3,0,0],"attributes":{"type":"herbs","format":"bag","brand":"ridge"}}
+{"id":"herbs-tin","vector":[0,0,0,1,0,0.7,0,0,0,0.3,0],"attributes":{"type":"herbs","format":"tin","brand":"elm"}}
+{"id":"herbs-mug","vector":[0,0,0,1,0,0,0.7,0,0,0,0.3],"attributes":{"type":"herbs","format":"mug","brand":"bay"}}
+{"id":"herbs-set","vector":[0,0,0,1,0,0,0,0.7,0.3,0,0],"attributes":{"type":"herbs","format":"set","brand":"ridge"}}

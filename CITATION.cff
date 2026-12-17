@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "Please cite the TopoSID paper when using the method."
+title: "TopoSID in PyTorch for generative recommendation"
+type: software
+version: 0.1.0
+license: MIT
+authors:
+  - name: "TopoSID PyTorch project contributors"
+preferred-citation:
+  type: article
+  title: "TopoSID: Topological Pairwise Alignment for Semantic ID in Generative Recommendation"
+  journal: "arXiv"
+  year: 2026
+  doi: "10.48550/arXiv.2612.20909"
+  url: "https://arxiv.org/abs/2612.20909"
+  authors:
+    - family-names: "Chen"
+      given-names: "Sirui"
+    - family-names: "Xu"
+      given-names: "Yi"
+    - family-names: "Deng"
+      given-names: "Hao"
+    - family-names: "Gao"
+      given-names: "Yuan"
+    - family-names: "Zhang"
+      given-names: "Yu"
+    - family-names: "Zeng"
+      given-names: "Xiaoyi"
+    - family-names: "Hu"
+      given-names: "Jinxin"
+    - family-names: "Wang"
+      given-names: "Can"
+    - family-names: "Chen"
+      given-names: "Jiawei"
